@@ -95,6 +95,7 @@ Algebraic combinatorics and enumerative combinatorics, with a focus on:
 * Talks and posters
 ** Upcoming
 ** 2026
+- Higher level grounded partitions of type \( A_n^{(1)} \), [[https://symposia.kias.re.kr/the-38th-kias-combinatorics/page/r38][The 38th KIAS Combinatorics Workshop]], Busan, Korea, Dec 21-23, (2026)
 - Integer partitions and their identities, [[https://math.pusan.ac.kr/math/11256/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbWF0aCUyRjE0MDElMkYxNDYyNzE1JTJGYXJ0Y2xWaWV3LmRvJTNGcGFnZSUzRDElMjZmaW5kVHlwZSUzRCUyNmZpbmRXb3JkJTNEJTI2ZmluZENsU2VxJTNEJTI2ZmluZE9wbndyZCUzRCUyNnJnc0JnbmRlU3RyJTNEJTI2cmdzRW5kZGVTdHIlM0QlMjZwYXNzd29yZCUzRCUyNg%3D%3D][PNU Colloquium]], Pusan National University, Busan, Korea, Sep 17, (2026)
 - Discriminants of orthogonal polynomials, [[https://opsfa18.com/][18th Orthogonal Polynomials, Special Functions and Applications (OPSFA18)]], Doshisha University, Kyoto, Japan, Aug 17-21, (2026)
 - Particle motion methods for Andrews–Gordon and Stanton type identities (poster), [[https://sites.math.washington.edu/fpsac2026/][FPSAC 2026]], University of Washington, USA, July 13-17, (2026)
