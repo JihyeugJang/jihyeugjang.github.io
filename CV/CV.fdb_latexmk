@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1798027212.53261 "CV.tex" "CV.pdf" "CV" 1798027212.90636 0
+["pdflatex"] 1798176651.76761 "CV.tex" "CV.pdf" "CV" 1798176652.16463 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc" 1165713224 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -93,9 +93,9 @@
   "/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1785719794 5573038 ad3e0d8c63dbec7957113a2386d66888 ""
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1785719997 3656458 2e456fc88d7010c0bc13dd2e8baac412 ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
-  "CV.aux" 1798027212.87949 207 94bd4a164ab0629cc154304cff46bf92 "pdflatex"
-  "CV.out" 1798027212.77327 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "CV.tex" 1798027212.02222 14791 9c45fb50f26ba373a724d6e0b87377d3 ""
+  "CV.aux" 1798176652.13517 207 94bd4a164ab0629cc154304cff46bf92 "pdflatex"
+  "CV.out" 1798176652.02755 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "CV.tex" 1798176651.63063 14916 e407e4329e4079d82669e8456b4416d0 ""
   (generated)
   "CV.aux"
   "CV.log"

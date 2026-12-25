@@ -41,6 +41,8 @@ Algebraic combinatorics and enumerative combinatorics, with a focus on:
 
 * Papers
 ** Preprints
+- (with Byung-Hak Hwang, Jaeseong Oh, Se-jin Oh) Graded dimensions of Specht modules: formulas and coefficient properties
+  - [[https://arxiv.org/abs/2612.40405][arXiv:2612.40405]]
 - (with Benedek Dombos, Jehanne Dousse) Grounded partitions of type $A_n^{(1)}$ at level $\ell$, Andrews-Gordon type identities and cylindric partitions
   - [[https://arxiv.org/abs/2612.18559][arXiv:2612.18559]]
 - (with Mourad E. H. Ismail, Jang Soo Kim, Dennis Stanton) Discriminants and resultants of orthogonal polynomials
